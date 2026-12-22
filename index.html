@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tukang Online</title>
+<body style="font-family:sans-serif;text-align:center;padding:40px">
+  <h2>Tukang Online</h2>
+  <p>Ketuk tombol di bawah untuk kembali ke aplikasi.</p>
+  <a id="buka" style="font-size:20px">Buka aplikasi</a>
+  <script>
+    document.getElementById('buka').href =
+      'com.tukangonline.app://login-callback' + location.search + location.hash;
+  </script>
+</body>
